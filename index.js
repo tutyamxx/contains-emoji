@@ -1,11 +1,11 @@
 /**
  *  contains-emoji - 👀 Checks if a string contains one or more emojis
- *  @version: v1.3.6
+ *  @version: v1.3.7
  *  @link: https://github.com/tutyamxx/contains-emoji
  *  @license: MIT
  **/
 
-const emojiRegex = require('emoji-regex');
+const { default: emojiRegex } = require('emoji-regex');
 
 /**
  * Checks whether a string contains one or more emoji characters,

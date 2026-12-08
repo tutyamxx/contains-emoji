@@ -1,5 +1,9 @@
 const containsEmoji = require('../index.js');
 
+test('Should expose the same function as the default export', () => {
+    expect(containsEmoji.default).toBe(containsEmoji);
+});
+
 test('Should return true if string contains one or more emojis', () => {
     expect(containsEmoji('I ate a slice of cake 🍰 last night.')).toBe(true);
     expect(containsEmoji('This company makes amazing cakes 🎂 🎂 🎂. I took a slice 🍰, it was delicious!')).toBe(true);
